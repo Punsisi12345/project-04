@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Practical_4</string>
+    <string name="app_title_txt">Chat App</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="sign_in">Sign In Fragment</string>
+    <string name="sign_up">Sign Up Fragment</string>
 </resources>
